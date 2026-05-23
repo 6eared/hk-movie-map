@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HK Movie Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIINfQJdRZ8VMK05QKt9k60lmmuc6ed0xI=" crossorigin="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <header class="hero">
+        <p class="eyebrow">Open cinema geography of Hong Kong</p>
+        <h1>HK Movie Map</h1>
+        <p class="lede">從電影畫面回到香港街道：取景地、鏡頭感、城市變化與可信度證據。</p>
+      </header>
+
+      <section class="controls" aria-label="Filters">
+        <label>
+          <span>電影</span>
+          <select id="filmFilter">
+            <option value="all">全部電影</option>
+          </select>
+        </label>
+        <label>
+          <span>可信度</span>
+          <select id="confidenceFilter">
+            <option value="all">全部</option>
+            <option value="confirmed">confirmed</option>
+            <option value="likely">likely</option>
+            <option value="uncertain">uncertain</option>
+          </select>
+        </label>
+        <label>
+          <span>區域</span>
+          <select id="districtFilter">
+            <option value="all">全香港</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="stats" id="stats"></section>
+      <section class="scene-list" id="sceneList" aria-label="Scene cards"></section>
+    </aside>
+
+    <main class="map-panel">
+      <div id="map"></div>
+      <div class="map-note">
+        <strong>MVP note</strong>
+        <span>不收錄電影截圖；confirmed 需要 source/evidence 支撐。</span>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

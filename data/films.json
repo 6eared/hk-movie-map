@@ -1,0 +1,74 @@
+[
+  {
+    "id": "chungking-express",
+    "title_en": "Chungking Express",
+    "title_zh": "重庆森林",
+    "year": 1994,
+    "director": "Wong Kar-wai",
+    "summary_zh": "王家卫的香港都市寓言，以警察、快餐店、重庆大厦与中环扶梯串起失恋、偶遇和城市孤独。",
+    "themes": ["都市孤独", "九十年代香港", "偶遇", "霓虹"]
+  },
+  {
+    "id": "in-the-mood-for-love",
+    "title_en": "In the Mood for Love",
+    "title_zh": "花样年华",
+    "year": 2000,
+    "director": "Wong Kar-wai",
+    "summary_zh": "关于克制、错过与邻里空间的电影，香港旧楼、窄巷、楼梯和饭店构成一种暧昧的时间胶囊。",
+    "themes": ["旧香港", "克制", "记忆", "室内空间"]
+  },
+  {
+    "id": "infernal-affairs",
+    "title_en": "Infernal Affairs",
+    "title_zh": "无间道",
+    "year": 2002,
+    "director": "Andrew Lau, Alan Mak",
+    "summary_zh": "香港警匪类型片的关键作品，用天台、警署、街道和高楼空间表现身份互换与心理压力。",
+    "themes": ["警匪", "身份", "天台", "现代香港"]
+  },
+  {
+    "id": "a-better-tomorrow",
+    "title_en": "A Better Tomorrow",
+    "title_zh": "英雄本色",
+    "year": 1986,
+    "director": "John Woo",
+    "summary_zh": "吴宇森英雄片代表作，兄弟情、江湖义气与香港八十年代城市空间绑定在一起。",
+    "themes": ["英雄片", "兄弟情", "八十年代香港", "码头"]
+  },
+  {
+    "id": "fallen-angels",
+    "title_en": "Fallen Angels",
+    "title_zh": "堕落天使",
+    "year": 1995,
+    "director": "Wong Kar-wai",
+    "summary_zh": "更夜、更碎、更贴近边缘人的王家卫香港，广角、手持和夜色让城市像一台失眠机器。",
+    "themes": ["夜香港", "边缘人", "广角", "失眠"]
+  },
+  {
+    "id": "rouge",
+    "title_en": "Rouge",
+    "title_zh": "胭脂扣",
+    "year": 1987,
+    "director": "Stanley Kwan",
+    "summary_zh": "关锦鹏以塘西、石塘咀与现代香港之间的时间缝隙，讲述如花和十二少的旧梦重返。",
+    "themes": ["旧香港", "塘西", "爱情", "时间"]
+  },
+  {
+    "id": "ptu",
+    "title_en": "PTU",
+    "title_zh": "PTU",
+    "year": 2003,
+    "director": "Johnnie To",
+    "summary_zh": "杜琪峰的夜间巡逻电影，尖沙咀街道、后巷和空旷城市界面构成黑色寓言。",
+    "themes": ["夜巡", "尖沙咀", "黑色电影", "街道"]
+  },
+  {
+    "id": "king-of-comedy",
+    "title_en": "The King of Comedy",
+    "title_zh": "喜剧之王",
+    "year": 1999,
+    "director": "Stephen Chow, Lee Lik-chi",
+    "summary_zh": "周星驰关于小演员、尊严和梦想的作品，海边、片场与社区空间有强烈香港草根气。",
+    "themes": ["草根", "梦想", "喜剧", "海边"]
+  }
+]

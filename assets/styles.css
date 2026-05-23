@@ -1,0 +1,152 @@
+:root {
+  --bg: #0d0c0b;
+  --panel: rgba(19, 17, 15, 0.94);
+  --panel-2: #171410;
+  --text: #f5efe5;
+  --muted: #b8aa97;
+  --line: rgba(245, 239, 229, 0.13);
+  --gold: #d8a84f;
+  --red: #b44a3d;
+  --green: #74a57f;
+  --blue: #7aa6c2;
+  --shadow: 0 24px 70px rgba(0,0,0,0.45);
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 18% 10%, rgba(216,168,79,0.16), transparent 28%),
+    radial-gradient(circle at 76% 18%, rgba(180,74,61,0.12), transparent 24%),
+    var(--bg);
+}
+
+.app-shell { display: grid; grid-template-columns: 430px 1fr; min-height: 100vh; }
+.sidebar {
+  position: relative;
+  z-index: 5;
+  padding: 28px;
+  background: linear-gradient(180deg, rgba(13,12,11,0.98), rgba(20,17,13,0.96));
+  border-right: 1px solid var(--line);
+  overflow-y: auto;
+  max-height: 100vh;
+  box-shadow: var(--shadow);
+}
+
+.hero { margin-bottom: 24px; }
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--gold);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  font-weight: 700;
+}
+h1 {
+  margin: 0;
+  font-family: "Noto Serif TC", serif;
+  font-size: 46px;
+  line-height: 0.96;
+  letter-spacing: -0.04em;
+}
+.lede { color: var(--muted); line-height: 1.7; margin: 16px 0 0; }
+
+.controls {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+label span { display: block; font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+select {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #0f0d0a;
+  color: var(--text);
+  padding: 11px 12px;
+  outline: none;
+}
+select:focus { border-color: var(--gold); }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 16px 0;
+}
+.stat {
+  padding: 12px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--line);
+}
+.stat strong { display: block; font-size: 22px; }
+.stat span { color: var(--muted); font-size: 12px; }
+
+.scene-list { display: grid; gap: 14px; }
+.card {
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 16px;
+  background: rgba(23,20,16,0.86);
+  cursor: pointer;
+  transition: transform .18s ease, border-color .18s ease, background .18s ease;
+}
+.card:hover, .card.active {
+  transform: translateY(-2px);
+  border-color: rgba(216,168,79,0.65);
+  background: rgba(30,25,18,0.98);
+}
+.card-top { display: flex; justify-content: space-between; gap: 12px; align-items: start; }
+.card h2 { margin: 0; font-size: 17px; line-height: 1.3; }
+.card .film { color: var(--gold); font-size: 12px; margin-top: 4px; }
+.badge {
+  flex: 0 0 auto;
+  font-size: 11px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+}
+.badge.confirmed { color: var(--green); }
+.badge.likely { color: var(--blue); }
+.badge.uncertain { color: var(--red); }
+.card p { color: var(--muted); line-height: 1.62; margin: 12px 0; font-size: 14px; }
+.meta { display: grid; gap: 6px; font-size: 12px; color: #d6c8b5; }
+.meta b { color: var(--text); }
+
+.map-panel { position: relative; min-height: 100vh; }
+#map { height: 100vh; width: 100%; background: #111; }
+.map-note {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  z-index: 800;
+  max-width: 360px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: rgba(13,12,11,0.88);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(14px);
+  color: var(--muted);
+  font-size: 12px;
+}
+.map-note strong { display: block; color: var(--gold); margin-bottom: 4px; }
+
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: #171410;
+  color: var(--text);
+  border: 1px solid rgba(216,168,79,0.25);
+}
+.popup h3 { margin: 0 0 5px; }
+.popup p { margin: 4px 0; color: var(--muted); }
+
+@media (max-width: 900px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar { max-height: none; }
+  #map { height: 62vh; }
+}
